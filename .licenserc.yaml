@@ -21,5 +21,6 @@ header:
     - 'CODEOWNERS'
     - 'renovate.json'
     - 'meilisearch/action.yml'
+    - 'ipfs/action.yml'
 
   comment: on-failure
